@@ -1,8 +1,8 @@
 {
-"updated":"2026-11-18",
+"updated":"2026-11-22",
 "notes_since":"2026-07-03",
 "since":"2026-10-16",
-"until":"2026-11-17",
+"until":"2026-11-21",
 "method":{
 "gap_min":15,
 "note":"Claude Code の会話記録の時刻から計算"
@@ -1610,6 +1610,58 @@
 ],
 "en":[
 "Submitted the final report for my C typing-app lab"
+]
+},
+"2026-11-18":{
+"h":2.2,
+"p":29,
+"a":9,
+"t":[
+"build"
+],
+"ja":[
+"このページに「毎日の記録」のカレンダーを足した"
+],
+"en":[
+"Added this daily log calendar to the page"
+]
+},
+"2026-11-19":{
+"h":0.3,
+"p":3,
+"a":6,
+"t":[
+"study",
+"talk"
+],
+"ja":[
+"電気回路の中間テストの解説を作り直し、問題ごとに回路図を足した",
+"英語スピーチの原稿を v29 にした"
+],
+"en":[
+"Rebuilt my circuits midterm review and added a circuit diagram to each problem",
+"English speech script v29"
+]
+},
+"2026-11-20":{
+"h":0.1,
+"p":2,
+"a":4
+},
+"2026-11-21":{
+"h":0.3,
+"p":5,
+"a":8,
+"t":[
+"talk"
+],
+"ja":[
+"英語スピーチのスライドを v48（32枚）まで直した",
+"学内の英語プログラムの課題解決スライドを見やすく作り直した"
+],
+"en":[
+"English speech slides up to v48 (32 slides)",
+"Made the slides for a problem-solving project in my English program easier to read"
 ]
 }
 }
