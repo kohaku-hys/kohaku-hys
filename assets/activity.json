@@ -1,8 +1,8 @@
 {
-"updated":"2026-11-22",
+"updated":"2026-12-06",
 "notes_since":"2026-07-03",
 "since":"2026-10-16",
-"until":"2026-11-21",
+"until":"2026-12-05",
 "method":{
 "gap_min":15,
 "note":"Claude Code の会話記録の時刻から計算"
@@ -1649,8 +1649,8 @@
 "a":4
 },
 "2026-11-21":{
-"h":0.3,
-"p":5,
+"h":0.4,
+"p":7,
 "a":8,
 "t":[
 "talk"
@@ -1662,6 +1662,169 @@
 "en":[
 "English speech slides up to v48 (32 slides)",
 "Made the slides for a problem-solving project in my English program easier to read"
+]
+},
+"2026-11-22":{
+"h":0.0,
+"p":0,
+"a":10
+},
+"2026-11-23":{
+"h":0.0,
+"p":0,
+"a":5
+},
+"2026-11-24":{
+"h":2.4,
+"p":31,
+"a":10,
+"t":[
+"study",
+"talk",
+"club"
+],
+"ja":[
+"電子回路の実験（CR回路とトランジスタのスイッチング）のレポートを仕上げた",
+"英語スピーチのスライドと原稿を直し、強く言う語に印を付けた",
+"国際交流のクリスマスBBQの参加募集の文を書いた"
+],
+"en":[
+"Finished my lab report on RC circuits and transistor switching",
+"Revised my English speech slides and script, marking the words to stress",
+"Wrote the call for participants for an international Christmas BBQ"
+]
+},
+"2026-11-25":{
+"h":0.1,
+"p":1,
+"a":7
+},
+"2026-11-26":{
+"h":0.0,
+"p":0,
+"a":2,
+"t":[
+"study",
+"talk"
+],
+"ja":[
+"電子回路の中間テストの対策（過去問の解説と模擬テスト）を作った",
+"英語スピーチの練習用の音声を聞き直し、話す原稿を息つぎごとに改行する形にした"
+],
+"en":[
+"Made a study set for my electronic circuits midterm (past-exam notes and a mock test)",
+"Checked my speech practice audio and reformatted the script with one breath per line"
+]
+},
+"2026-11-27":{
+"h":0.7,
+"p":9,
+"a":1,
+"t":[
+"study",
+"talk"
+],
+"ja":[
+"英語スピーチの最終版のスライドと原稿を仕上げて出した",
+"ラプラス変換（複素周波数 s）の解説ページを作った"
+],
+"en":[
+"Finished and submitted the final slides and script for my English speech",
+"Made an explainer page on the Laplace transform (complex frequency s)"
+]
+},
+"2026-11-28":{
+"h":0.0,
+"p":0,
+"a":1
+},
+"2026-11-29":{
+"h":0.0,
+"p":0,
+"a":1
+},
+"2026-11-30":{
+"h":2.3,
+"p":31,
+"a":7,
+"t":[
+"study",
+"talk"
+],
+"ja":[
+"授業の振り返りの課題（失敗や困難との向き合い方）を書いて出した",
+"英語スピーチのスライドを本番用に直した"
+],
+"en":[
+"Wrote and submitted a class reflection on facing failure and difficulty",
+"Polished my English speech slides for the final"
+]
+},
+"2026-12-01":{
+"h":1.3,
+"p":19,
+"a":11,
+"t":[
+"study",
+"talk"
+],
+"ja":[
+"実験でホイートストンブリッジを組んで測り、レポートを進めた",
+"技術者倫理の授業の事例検討会で発表した"
+],
+"en":[
+"Built and measured a Wheatstone bridge in the lab and worked on the report",
+"Presented a case study in my engineering ethics class"
+]
+},
+"2026-12-02":{
+"h":0.1,
+"p":1,
+"a":6
+},
+"2026-12-03":{
+"h":0.0,
+"p":0,
+"a":8,
+"t":[
+"talk",
+"club"
+],
+"ja":[
+"学内の英語スピーチコンテスト FIT TALKS 2026（上級部門）の本番で発表した",
+"クリスマスBBQの申込者からの問い合わせに答える文を作った"
+],
+"en":[
+"Gave my talk at the final of FIT TALKS 2026 (advanced division), an English speech contest at my university",
+"Drafted replies to questions from people who signed up for the Christmas BBQ"
+]
+},
+"2026-12-04":{
+"h":0.0,
+"p":1,
+"a":10,
+"t":[
+"study"
+],
+"ja":[
+"1年生向けの生成AI活用ガイドで、担当の章（考える力を落とさないために）を書き直した"
+],
+"en":[
+"Rewrote my chapter of a generative AI guide for first-year students (keeping your own thinking skills)"
+]
+},
+"2026-12-05":{
+"h":0.3,
+"p":5,
+"a":6,
+"t":[
+"club"
+],
+"ja":[
+"クリスマスBBQの会場を借りる手続きを済ませた"
+],
+"en":[
+"Finished the paperwork to book the venue for the Christmas BBQ"
 ]
 }
 }
