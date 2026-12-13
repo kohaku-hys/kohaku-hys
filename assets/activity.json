@@ -1,8 +1,8 @@
 {
-"updated":"2026-12-06",
+"updated":"2026-12-13",
 "notes_since":"2026-07-03",
 "since":"2026-10-16",
-"until":"2026-12-05",
+"until":"2026-12-12",
 "method":{
 "gap_min":15,
 "note":"Claude Code の会話記録の時刻から計算"
@@ -1825,6 +1825,119 @@
 ],
 "en":[
 "Finished the paperwork to book the venue for the Christmas BBQ"
+]
+},
+"2026-12-06":{
+"h":1.9,
+"p":15,
+"a":11,
+"t":[
+"talk",
+"build"
+],
+"ja":[
+"チームの英語発表のスライドを12枚に組み直し、話す原稿も直した",
+"ポートフォリオに FIT TALKS 2026 の結果を足した"
+],
+"en":[
+"Rebuilt my team's English presentation into 12 slides and revised the script",
+"Added the FIT TALKS 2026 result to my portfolio"
+]
+},
+"2026-12-07":{
+"h":3.9,
+"p":64,
+"a":8,
+"t":[
+"study",
+"build"
+],
+"ja":[
+"プログラミングの授業で Python のテストを受け、出た問題を振り返るまとめを作った",
+"Blender の3Dキャラを使う縦型ショート動画を作った"
+],
+"en":[
+"Took a Python test in my programming class and wrote a review of the questions",
+"Made a vertical short video with 3D characters in Blender"
+]
+},
+"2026-12-08":{
+"h":0.9,
+"p":16,
+"a":10,
+"t":[
+"study",
+"build"
+],
+"ja":[
+"ホイートストンブリッジの実験レポートを仕上げ、次の交流ブリッジの実験の準備をした",
+"手本の動画をまねて、自分の活動を紹介する動画を作りながら動画編集を練習した"
+],
+"en":[
+"Finished my Wheatstone bridge lab report and prepared for the next AC bridge lab",
+"Practiced video editing by making a video that introduces my activities"
+]
+},
+"2026-12-09":{
+"h":0.3,
+"p":2,
+"a":6,
+"t":[
+"club"
+],
+"ja":[
+"海外研修の事前学習で、英語3分のふり返り原稿を作った"
+],
+"en":[
+"Wrote a 3-minute English reflection for the pre-departure program of an overseas study trip"
+]
+},
+"2026-12-10":{
+"h":3.2,
+"p":31,
+"a":8,
+"t":[
+"club",
+"build"
+],
+"ja":[
+"ピアサポーターとして期末試験前の勉強会を企画し、ポスターとアンケートを作った",
+"スマートミラーに映すページ（時計・天気）を作った"
+],
+"en":[
+"Planned a study session before final exams as a peer supporter, with a poster and a survey",
+"Made a page for a smart mirror (clock and weather)"
+]
+},
+"2026-12-11":{
+"h":2.1,
+"p":50,
+"a":9,
+"t":[
+"club"
+],
+"ja":[
+"学内の国際交流団体 GSL のクリスマスBBQを運営し、当日の配布物を作った"
+],
+"en":[
+"Ran the Christmas BBQ of GSL, an international student group at my university, and made the handouts for the day"
+]
+},
+"2026-12-12":{
+"h":0.1,
+"p":1,
+"a":7,
+"t":[
+"club",
+"build"
+],
+"ja":[
+"クリスマスBBQのアンケートを集計し、報告書を作った",
+"ポートフォリオを複数ページの構成に作り直した"
+],
+"en":[
+"Summarized the Christmas BBQ survey and wrote a report",
+"Rebuilt my portfolio into multiple pages"
 ]
 }
 }
