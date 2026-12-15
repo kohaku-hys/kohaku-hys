@@ -45,7 +45,7 @@
     var yearH = 0, yearM = 0;
     keys.forEach(function (k) { if (k >= key(start)) { yearH += days[k].h; if (!days[k].e) yearM += days[k].h; } });
     window.__activitySummary = { year: Math.round(yearH), days: active };
-    document.getElementById("gh-title").innerHTML = bi("この1年で約 <b>" + Math.round(yearH) + " 時間</b>、AI と作業しました（うち実測 " + yearM.toFixed(1) + " 時間）", "About <b>" + Math.round(yearH) + " hours</b> with AI in the last year (" + yearM.toFixed(1) + " h measured)");
+    document.getElementById("gh-title").innerHTML = bi("この1年で約 <b>" + Math.round(yearH) + " 時間</b>、AI と作業しました（うち実測 " + Math.round(yearM) + " 時間）", "About <b>" + Math.round(yearH) + " hours</b> with AI in the last year (" + Math.round(yearM) + " h measured)");
     var sd = parse(data.since);
     document.getElementById("gh-since").innerHTML = bi((sd.getMonth() + 1) + "月" + sd.getDate() + "日からは実測。それより前は日記をもとにした推定です", "Measured since " + MON_EN[sd.getMonth()] + " " + sd.getDate() + "; earlier days are estimates from my notes");
 
@@ -97,7 +97,9 @@
       card.innerHTML = html;
     }
     var good = keys.filter(function (k) { return days[k].h > 0 && days[k].ja && days[k].ja.length; });
-    show(good.length ? good[good.length - 1] : keys[keys.length - 1]);
+    /* 最初に出す日: 最近14日でいちばん長く作業した日（2026-12-15 レビュー「0.1時間の日が最初に出ると弱い」） */
+    var recent14 = good.slice(-14), best = recent14.reduce(function (a, k) { return !a || days[k].h > days[a].h ? k : a; }, null);
+    show(best || (good.length ? good[good.length - 1] : keys[keys.length - 1]));
 
     var recent = document.getElementById("recent");
     if (!recent) return;

@@ -110,8 +110,8 @@
     else line(L("command not found: " + esc(name) + "（help で一覧が出ます）", "command not found: " + esc(name) + " (type help)"), "dim");
   }
 
-  /* 最初は whoami と goal を打ち込んで見せる。動きを減らす設定なら一度に出す */
-  var queue = ["whoami", "goal"];
+  /* 最初は help を打ち込んでコマンドの一覧を見せる（whoami と goal は左の文と同じなので 2026-12-15 にやめた）。動きを減らす設定なら一度に出す */
+  var queue = ["help"];
   var typing = true;
   function typeNext() {
     if (!queue.length) { typing = false; line(L("help でコマンドの一覧が出ます。下のキーを押しても動きます。", "Type help, or press the keys below."), "dim"); return; }
