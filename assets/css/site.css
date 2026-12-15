@@ -100,8 +100,9 @@ a.fact:hover b { color: var(--accent); }
 .tl li:not(.has-img) .tl-body { grid-column: 2 / 4; }
 .tl .when { padding-top: 1px; font-size: 13.5px; color: var(--fg); font-weight: 500; }
 .tl-body p { margin: 0; }
-.tl-link { color: var(--accent); }
-.tl-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.tl-link { color: inherit; }
+.tl-link::after { content: "›"; margin-left: 0.4em; color: var(--accent); font-weight: 400; }
+.tl-link:hover { color: var(--accent); text-decoration: none; }
 .tl-img img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; background: var(--soft); }
 
 .term-top { display: none; }
