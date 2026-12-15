@@ -51,10 +51,10 @@ html[data-lang="en"] [lang="ja"] { display: none !important; }
 
 /* トップの冒頭 */
 /* 2026-12-15 本人「自己紹介みにくい・ページを変えずにすごいと分かるように」: 名前と一文の下に、数字の実績6つと写真4枚を最初の画面に置く */
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); grid-template-areas: "intro term" "facts facts" "shots shots"; gap: 32px 48px; align-items: start; padding-block: 48px 56px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); grid-template-areas: "intro term" "facts facts" "career career"; gap: 32px 48px; align-items: start; padding-block: 48px 56px; }
 .intro { grid-area: intro; }
 .facts { grid-area: facts; }
-.shots { grid-area: shots; }
+.career { grid-area: career; padding: 16px 0 0; border-top: 0; }
 .termbox { grid-area: term; }
 .aff { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
 .hero h1 { font-size: 40px; line-height: 1.25; margin: 0; font-weight: 700; letter-spacing: 0.02em; }
@@ -70,10 +70,14 @@ a.fact:hover b { color: var(--accent); }
 .fact b { display: block; font: 500 34px/1.15 var(--font-mono); font-variant-numeric: tabular-nums; }
 .fact > span { display: block; margin-top: 6px; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
 
-.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.shot { display: block; min-width: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
-.shot img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--soft); margin-bottom: 6px; }
-a.shot:hover { color: var(--fg); text-decoration: none; }
+/* 経歴（年表16行。写真がある行は右に1枚、詳しいページへのリンクを下に） */
+.tl { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.tl li { display: grid; grid-template-columns: 6em minmax(0, 1fr) 168px; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.tl li:not(.has-img) .tl-body { grid-column: 2 / 4; }
+.tl .when { padding-top: 1px; }
+.tl-body p { margin: 0; }
+.tl-more { margin: 4px 0 0 !important; display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 13.5px; }
+.tl-img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--soft); }
 
 .term-top { display: none; }
 .screen { background: var(--screen); color: var(--screen-fg); border-radius: 8px; padding: 14px 16px; height: 260px; overflow-y: auto; font: 400 13.5px/1.7 var(--font-mono); }
@@ -115,7 +119,8 @@ a.card:hover h3 { color: var(--accent); }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .ph { width: 100%; height: 100%; display: grid; place-items: center; font: 500 15px var(--font-mono); color: var(--muted); padding: 12px; text-align: center; }
 .card p { margin: 6px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.75; }
-.card .more { display: none; }
+.card .more { display: block; margin-top: 8px; font-size: 14.5px; color: var(--accent); }
+a.card:hover .more { text-decoration: underline; text-underline-offset: 3px; }
 
 /* 作品一覧 */
 .filters { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 8px; font-size: 14px; }
@@ -221,9 +226,8 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 @media (max-width: 800px) {
-  .hero .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "facts" "shots" "term"; padding-block: 36px 40px; gap: 28px; }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "facts" "career" "term"; padding-block: 36px 40px; gap: 28px; }
   .facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .shots { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps li { grid-template-columns: minmax(0, 1fr); }
@@ -247,4 +251,12 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
   .fact { padding: 14px 12px 14px 0; }
   .fact b { font-size: 28px; }
   .fact > span { font-size: 12.5px; }
+  .tl li { grid-template-columns: minmax(0, 1fr) 104px; gap: 2px 14px; }
+  .tl .when { grid-column: 1 / -1; }
+  .tl li:not(.has-img) .tl-body { grid-column: 1 / -1; }
+  .tl-body p { font-size: 15px; }
+  .card { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 0 14px; align-content: start; }
+  .card .thumb { grid-row: 1 / span 4; margin: 0; }
+  .card > :not(.thumb) { grid-column: 2; }
+  .card p { font-size: 13.5px; }
 }
