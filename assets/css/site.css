@@ -79,6 +79,7 @@ a.tool:hover h3 { color: var(--accent); }
 .lead { font-size: 18px; line-height: 1.8; margin: 20px 0 0; max-width: 30em; }
 .goal { margin: 18px 0 0; font-weight: 500; }
 .goal small { display: block; font-size: 12px; color: var(--muted); font-weight: 400; }
+.goal small.goal-why { margin-top: 4px; font-size: 13px; }
 
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
 .fact { display: block; padding: 16px 20px 16px 0; border-bottom: 1px solid var(--line); color: var(--fg); min-width: 0; }

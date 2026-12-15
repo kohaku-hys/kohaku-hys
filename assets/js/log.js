@@ -32,7 +32,7 @@
       if (has(days[key(t)])) { run++; if (run > best) best = run; } else run = 0;
     }
     var stats = document.getElementById("log-stats");
-    [
+    if (stats) [
       [Math.round(total) + "<small>h</small>", bi("AI と作業した時間（うち実測 " + Math.round(measured) + "h）", "Hours with AI (" + Math.round(measured) + "h measured)")],
       [active + "<small>" + bi("日", "days") + "</small>", bi("記録のある日", "Days on record")],
       [prompts.toLocaleString() + "<small>" + bi("回", "") + "</small>", bi("Claude に指示した回数", "Instructions to Claude")],
@@ -47,7 +47,8 @@
     var yearH = 0, yearM = 0;
     keys.forEach(function (k) { if (k >= key(start)) { yearH += days[k].h; if (!days[k].e) yearM += days[k].h; } });
     window.__activitySummary = { year: Math.round(yearH), days: active };
-    document.getElementById("gh-title").innerHTML = bi((parse(keys[0]).getMonth() + 1) + "月" + parse(keys[0]).getDate() + "日から約 <b>" + Math.round(yearH) + " 時間</b>、AI と作業しました（うち実測 " + Math.round(yearM) + " 時間）", "About <b>" + Math.round(yearH) + " hours</b> with AI since " + MON_EN[parse(keys[0]).getMonth()] + " " + parse(keys[0]).getDate() + " (" + Math.round(yearM) + " h measured)");
+    var sd0 = parse(data.since);
+    document.getElementById("gh-title").innerHTML = bi((sd0.getMonth() + 1) + "月" + sd0.getDate() + "日からの実測で <b>" + Math.round(yearM) + " 時間</b>、AI と作業しました（それより前の推定を足すと約 " + Math.round(yearH) + " 時間）", "<b>" + Math.round(yearM) + " hours</b> with AI, measured since " + MON_EN[sd0.getMonth()] + " " + sd0.getDate() + " (about " + Math.round(yearH) + " h with earlier estimates)");
     var sd = parse(data.since);
     document.getElementById("gh-since").innerHTML = bi((sd.getMonth() + 1) + "月" + sd.getDate() + "日からは実測。それより前は日記をもとにした推定です", "Measured since " + MON_EN[sd.getMonth()] + " " + sd.getDate() + "; earlier days are estimates from my notes");
 
