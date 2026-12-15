@@ -89,9 +89,9 @@ a.fact:hover b { color: var(--accent); }
 
 /* 経歴（年表16行。写真がある行は右に1枚、詳しいページへのリンクを下に） */
 /* 経歴の区切りは点線（本人 2026-12-16「-----点線入れて」）。薄い --line だと点線が見えないので少し濃くする */
-.tl { --tl-rule: 1px dashed color-mix(in srgb, var(--fg) 24%, var(--bg)); list-style: none; margin: 0; padding: 0; border-bottom: var(--tl-rule); }
+.tl { --tl-rule: 1px solid color-mix(in srgb, var(--fg) 30%, var(--bg)); --tl-sub: 1px dashed color-mix(in srgb, var(--fg) 22%, var(--bg)); list-style: none; margin: 0; padding: 0; border-bottom: var(--tl-rule); }
 .tl li { display: grid; grid-template-columns: 4.5em minmax(0, 1fr) 120px; gap: 4px 20px; padding: 14px 0; border-top: var(--tl-rule); align-items: start; }
-.tl li.same { border-top: 0; padding-top: 4px; }
+.tl li.same { border-top: var(--tl-sub); padding-top: 12px; }
 .tl li.year { display: block; border-top: 0; padding: 28px 0 8px; }
 .tl li.year:first-child { padding-top: 4px; }
 .tl li.year h3 { margin: 0; font: 600 18px/1.3 var(--font-mono); letter-spacing: 0.02em; }
@@ -334,4 +334,17 @@ p, h1, h2, h3, li { text-wrap: pretty; }
   .facts { grid-area: auto / 1 / auto / -1; margin-top: 28px; }
   .tool { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; }
   .tool .rthumb { width: 96px; }
+}
+
+/* 冒頭の回数（本人 2026-12-16）。大きな数字の段にはせず、一文の下に小さく並べる */
+.counts { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 30px; }
+.counts a { display: grid; grid-template-columns: auto auto; column-gap: 8px; align-items: baseline; color: var(--fg); text-decoration: none; }
+.counts b { grid-row: 1 / span 2; font-size: 24px; font-weight: 700; line-height: 1.1; }
+.counts b span { font-size: 14px; font-weight: 600; margin-left: 1px; }
+.counts a > span { font-size: 14.5px; font-weight: 600; }
+.counts small { grid-column: 2; font-size: 12.5px; color: var(--muted); }
+.counts a:hover > span { color: var(--accent); }
+@media (max-width: 600px) {
+  .counts { flex-direction: column; gap: 10px; margin-top: 18px; }
+  .counts a { grid-template-columns: 58px minmax(0, 1fr); }
 }
