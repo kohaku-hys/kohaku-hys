@@ -114,7 +114,7 @@
   var queue = ["help"];
   var typing = true;
   function typeNext() {
-    if (!queue.length) { typing = false; line(L("help でコマンドの一覧が出ます。下のキーを押しても動きます。", "Type help, or press the keys below."), "dim"); return; }
+    if (!queue.length) { typing = false; line(L("help でコマンドの一覧が出ます。下のキーを押しても動きます。", "Type help, or press the keys below."), "dim"); screen.scrollTop = 0; return; }
     var cmd = queue.shift();
     if (reduce) { run(cmd); typeNext(); return; }
     var p = line('<span class="ps">kohaku@fit:~$</span> '), i = 0;

@@ -42,7 +42,7 @@ html[data-lang="en"] [lang="ja"] { display: none !important; }
 .logo b { font: 500 15px var(--font-mono); }
 .bar nav { display: flex; gap: 20px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .bar nav::-webkit-scrollbar { display: none; }
-.bar nav a { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.bar nav a { color: var(--muted); font-size: 14px; white-space: nowrap; padding: 8px 0; }
 .bar nav a:hover { color: var(--fg); text-decoration: none; }
 .bar nav a[aria-current="page"] { color: var(--fg); }
 .langs { display: inline-flex; gap: 2px; flex: none; }
@@ -72,14 +72,18 @@ a.fact:hover b { color: var(--accent); }
 
 /* 経歴（年表16行。写真がある行は右に1枚、詳しいページへのリンクを下に） */
 .tl { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
-.tl li { display: grid; grid-template-columns: 6em minmax(0, 1fr) 132px; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); align-items: start; }
+.tl li { display: grid; grid-template-columns: 4.5em minmax(0, 1fr) 120px; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); align-items: start; }
 .tl li.same { border-top: 0; padding-top: 4px; }
+.tl li.year { display: block; border-top: 0; padding: 28px 0 8px; }
+.tl li.year:first-child { padding-top: 4px; }
+.tl li.year h3 { margin: 0; font: 600 18px/1.3 var(--font-mono); letter-spacing: 0.02em; }
+.tl-body p.key { font-weight: 600; }
 .tl li:not(.has-img) .tl-body { grid-column: 2 / 4; }
 .tl .when { padding-top: 1px; font-size: 13.5px; color: var(--fg); font-weight: 500; }
 .tl-body p { margin: 0; }
 .tl-more { margin: 2px 0 0 !important; display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 14px; }
 .tl-more a { display: inline-block; padding: 6px 0; }
-.tl-img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--soft); }
+.tl-img img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; background: var(--soft); }
 
 .term-top { display: none; }
 .screen { background: var(--screen); color: var(--screen-fg); border-radius: 8px; padding: 14px 16px; height: 260px; overflow-y: auto; font: 400 13.5px/1.7 var(--font-mono); }
@@ -120,7 +124,7 @@ a.card:hover h3 { color: var(--accent); }
 .thumb { aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden; margin-bottom: 12px; background: var(--soft); }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .ph { width: 100%; height: 100%; display: grid; place-items: center; font: 500 15px var(--font-mono); color: var(--muted); padding: 12px; text-align: center; }
-.card p { margin: 6px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.75; }
+.card p { margin: 6px 0 0; font-size: 14.5px; color: color-mix(in srgb, var(--fg) 78%, var(--bg)); line-height: 1.75; }
 .card .more { display: block; margin-top: 8px; font-size: 14.5px; color: var(--accent); }
 a.card:hover .more { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -199,10 +203,10 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
 .stat span { font-size: 13px; color: var(--muted); }
 .gh-title { font-size: 14px; margin: 0 0 10px; color: var(--muted); }
 .gh-scroll { overflow-x: auto; }
-.gh-wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px; min-width: 640px; }
+.gh-wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px; }
 .gh-dows { display: grid; grid-template-rows: 16px repeat(7, 1fr); gap: 3px; font-size: 11px; color: var(--muted); }
 .gh-dows span { line-height: 1; display: flex; align-items: center; }
-.gh-cols { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); grid-template-rows: 16px repeat(7, auto); gap: 3px; }
+.gh-cols { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 18px); grid-template-rows: 16px repeat(7, auto); gap: 3px; }
 .gh-mon { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: visible; line-height: 16px; }
 .sq { aspect-ratio: 1; width: 100%; border: 0; padding: 0; border-radius: 2px; background: var(--g0); cursor: pointer; }
 .sq.l1 { background: var(--g1); } .sq.l2 { background: var(--g2); } .sq.l3 { background: var(--g3); } .sq.l4 { background: var(--g4); }
