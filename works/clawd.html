@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>タスクバーを歩くクロードくん | 林 琥珀</title>
+<meta name="description" content="Claude Code のマスコット Clawd を自分のコードで描き、タスクバーの上を歩かせています。Claude Code の作業の記録を1秒ごとに読み、何をしているかを動きで見せます。">
+<meta property="og:title" content="タスクバーを歩くクロードくん | 林 琥珀">
+<meta property="og:description" content="Claude Code のマスコット Clawd を自分のコードで描き、タスクバーの上を歩かせています。Claude Code の作業の記録を1秒ごとに読み、何をしているかを動きで見せます。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html"><span lang="ja">TOP</span><span lang="en">TOP</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品</span><span lang="en">Works</span></a><a href="../index.html#log"><span lang="ja">毎日の記録</span><span lang="en">Daily log</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">タスクバーを歩くクロードくん</span><span lang="en">Clawd walking on my taskbar</span></p>
+      
+      <p class="kind"><span lang="ja">自作ツール · 個人</span><span lang="en">My tool · Solo</span></p>
+      <h1><span lang="ja">タスクバーを歩くクロードくん</span><span lang="en">Clawd walking on my taskbar</span></h1>
+      <p class="lead" lang="ja">Claude Code のマスコット Clawd を自分のコードで描き、タスクバーの上を歩かせています。Claude Code の作業の記録を1秒ごとに読み、何をしているかを動きで見せます。</p><p class="lead" lang="en">I draw Clawd, the Claude Code mascot, with my own code and let it walk on my Windows taskbar. It reads Claude Code's log every second and shows what Claude is doing through its moves.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">記録</span><span lang="en">Log</span></span><b><span lang="ja">作業の記録を読む</span><span lang="en">Read the log</span></b><span lang="ja">1秒ごとに Claude Code の記録を見る</span><span lang="en">Check Claude Code's log every second</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">様子を決める</span><span lang="en">Decide the mood</span></b><span lang="ja">作業中・失敗・完了・ひま</span><span lang="en">Working, error, done or idle</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">PC の情報を足す</span><span lang="en">Add PC info</span></b><span lang="ja">締切・予定・CPU・電池</span><span lang="en">Deadlines, events, CPU, battery</span></li><li><span class="where"><span lang="ja">画面</span><span lang="en">Screen</span></span><b><span lang="ja">動きを描く</span><span lang="en">Draw the pose</span></b><span lang="ja">透明な窓にドットで描く</span><span lang="en">Draw it on a clear window</span></li><li><span class="where"><span lang="ja">自分</span><span lang="en">Me</span></span><b><span lang="ja">さわって使う</span><span lang="en">Use it</span></b><span lang="ja">クリックでメニュー・タイマー</span><span lang="en">Click for the menu or timer</span></li></ol></figure>
+      
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Type</span></dt><dd><span lang="ja">個人（コードは非公開）</span><span lang="en">Personal (code not public)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Python (tkinter, Pillow, uiautomation, psutil), Win32 API</span><span lang="en">Python (tkinter, Pillow, uiautomation, psutil), Win32 API</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">ポイント</span><span lang="en">Key points</span></h2><ul class="proof"><li><span lang="ja">Claude が使う道具に合わせて持ち物が変わります（コマンドはハンマー、読む時は本、書く時はペン、Web は双眼鏡）。サブエージェントが動くと、その数だけ小さいクロードくんが手伝いに出てきます。</span><span lang="en">Its tool changes with what Claude is doing: a hammer for commands, a book for reading, a pen for writing, binoculars for the web. When sub-agents run, that many small Clawds come out to help.</span></li><li><span lang="ja">今日か明日に締切があると旗を持ちます。右クリックで25分の集中タイマー。起動し直しても残り時間はそのままです。</span><span lang="en">It holds a flag when a deadline is today or tomorrow. A right-click starts a 25-minute focus timer, which survives a restart.</span></li><li><span lang="ja">何日も動かすうちに見つかった不具合を2つ直しました。1つは音量の部品の二重解放で落ちていた件、もう1つは毎回描き直していたせいでメモリを約20GB 使い切っていた件です。</span><span lang="en">I fixed two bugs that showed up after running for days: a crash from releasing an audio object twice, and about 20 GB of memory used up by redrawing every frame.</span></li><li><span lang="ja">2台の PC が様子を OneDrive で見せ合い、もう一方の PC の Claude が作業中なら、帽子をかぶった相棒が隣で働きます。</span><span lang="en">Two PCs share their state through OneDrive. When Claude is busy on the other PC, a partner in a hat works next to it.</span></li><li><span lang="ja">キャラクターは Anthropic の Claude Code のマスコットで、私のオリジナルではありません。絵は画像を使わず、コードで描いています。</span><span lang="en">The character is Anthropic's Claude Code mascot, not my original. I draw it in code, without image files.</span></li></ul></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月15日</span><span lang="en">Last updated December 15, 2026</span></div>
+</footer>
+</body>
+</html>

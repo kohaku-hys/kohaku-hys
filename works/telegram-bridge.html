@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Telegram から Claude Code を操作するブリッジ | 林 琥珀</title>
+<meta name="description" content="外出先のスマホから、家の PC の VS Code で動いている Claude Code に指示を送り、Claude からの質問にもボタンで答えられるようにしました。2026年11月からは、スマホの Claude アプリで直接見る方式に移りました。">
+<meta property="og:title" content="Telegram から Claude Code を操作するブリッジ | 林 琥珀">
+<meta property="og:description" content="外出先のスマホから、家の PC の VS Code で動いている Claude Code に指示を送り、Claude からの質問にもボタンで答えられるようにしました。2026年11月からは、スマホの Claude アプリで直接見る方式に移りました。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html"><span lang="ja">TOP</span><span lang="en">TOP</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品</span><span lang="en">Works</span></a><a href="../index.html#log"><span lang="ja">毎日の記録</span><span lang="en">Daily log</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">Telegram から Claude Code を操作するブリッジ</span><span lang="en">Telegram bridge to Claude Code</span></p>
+      
+      <p class="kind"><span lang="ja">自作ツール · 個人 · 2026年8月〜11月に使用</span><span lang="en">My tool · Solo · Used Aug-Nov 2026</span></p>
+      <h1><span lang="ja">Telegram から Claude Code を操作するブリッジ</span><span lang="en">Telegram bridge to Claude Code</span></h1>
+      <p class="lead" lang="ja">外出先のスマホから、家の PC の VS Code で動いている Claude Code に指示を送り、Claude からの質問にもボタンで答えられるようにしました。2026年11月からは、スマホの Claude アプリで直接見る方式に移りました。</p><p class="lead" lang="en">From my phone I could send instructions to Claude Code running in VS Code on my home PC, and answer its questions with buttons. In November 2026 I moved to watching sessions directly in the Claude phone app.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">スマホ</span><span lang="en">Phone</span></span><b><span lang="ja">スマホで指示</span><span lang="en">Send from phone</span></b><span lang="ja">外から Telegram に書く</span><span lang="en">I type an instruction in Telegram</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">PC が受け取る</span><span lang="en">The PC receives</span></b><span lang="ja">家の PC が受けて Claude に渡す</span><span lang="en">My home PC passes it to Claude</span></li><li><span class="where"><span lang="ja">Claude</span><span lang="en">Claude</span></span><b><span lang="ja">続きを進める</span><span lang="en">Claude works</span></b><span lang="ja">VS Code の Claude が作業する</span><span lang="en">Claude in VS Code continues the task</span></li><li><span class="where"><span lang="ja">スマホ</span><span lang="en">Phone</span></span><b><span lang="ja">迷ったら質問</span><span lang="en">Asks if unsure</span></b><span lang="ja">選択肢をボタンでスマホに聞く</span><span lang="en">It asks me with buttons</span></li><li><span class="where"><span lang="ja">スマホ</span><span lang="en">Phone</span></span><b><span lang="ja">結果が届く</span><span lang="en">Result arrives</span></b><span lang="ja">終わったら結果がスマホに来る</span><span lang="en">The result comes back to my phone</span></li></ol></figure>
+      
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Type</span></dt><dd><span lang="ja">個人（コードは非公開）</span><span lang="en">Personal (code not public)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Python, Claude Code hooks, Telegram Bot API, VS Code</span><span lang="en">Python, Claude Code hooks, Telegram Bot API, VS Code</span></dd></div><div><dt><span lang="ja">時期</span><span lang="en">When</span></dt><dd><span lang="ja">2026年8月に作り、11月まで使った</span><span lang="en">Built in Aug 2026, used until Nov</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">ポイント</span><span lang="en">Key points</span></h2><ul class="proof"><li><span lang="ja">モードは「オフ・在席・留守番」の3つです。留守番の間は、手が空いた Claude が次の指示を最大15分待ちます。</span><span lang="en">There were three modes: off, at desk and away. While I was away, Claude waited up to 15 minutes for my next instruction.</span></li><li><span lang="ja">Claude が選択肢つきで質問すると、1問ずつボタンで届きます。1つ選ぶ・いくつか選ぶ・自分で書く・おまかせ、に対応しました。30分答えないと PC の画面に戻ります。</span><span lang="en">Claude's multiple-choice questions came one at a time as buttons: pick one, pick several, type my own, or let Claude choose. After 30 minutes with no answer, the question went back to the PC screen.</span></li><li><span lang="ja">終わりの知らせには「続けて」「3行で要約」などのボタンが付きます。</span><span lang="en">The finish message had buttons such as "continue" and "3-line summary".</span></li></ul></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月15日</span><span lang="en">Last updated December 15, 2026</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PC から Echo をしゃべらせる | 林 琥珀</title>
+<meta name="description" content="PC のプログラムから、家の Amazon Echo に好きな日本語をしゃべらせます。寝坊しそうな朝に起こしたり、帰ってきた時に「おかえり、今からやる？」と聞いたりするのに使っています。">
+<meta property="og:title" content="PC から Echo をしゃべらせる | 林 琥珀">
+<meta property="og:description" content="PC のプログラムから、家の Amazon Echo に好きな日本語をしゃべらせます。寝坊しそうな朝に起こしたり、帰ってきた時に「おかえり、今からやる？」と聞いたりするのに使っています。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html"><span lang="ja">TOP</span><span lang="en">TOP</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品</span><span lang="en">Works</span></a><a href="../index.html#log"><span lang="ja">毎日の記録</span><span lang="en">Daily log</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">PC から Echo をしゃべらせる</span><span lang="en">Making my Echo speak from my PC</span></p>
+      <div class="detail-hero"><img src="../assets/img/echo-welcome-popup.png" alt="PC の画面の右下に出る「おかえり 今からやる？」の窓" style="object-fit:contain"></div>
+      <p class="kind"><span lang="ja">自作ツール · 個人 · 記事あり</span><span lang="en">My tool · Solo · Article</span></p>
+      <h1><span lang="ja">PC から Echo をしゃべらせる</span><span lang="en">Making my Echo speak from my PC</span></h1>
+      <p class="lead" lang="ja">PC のプログラムから、家の Amazon Echo に好きな日本語をしゃべらせます。寝坊しそうな朝に起こしたり、帰ってきた時に「おかえり、今からやる？」と聞いたりするのに使っています。</p><p class="lead" lang="en">A program on my PC makes my Amazon Echo say any Japanese text. I use it to wake me up on late mornings and to ask "Welcome home, start now?" when I get back.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">最初に1回ログイン</span><span lang="en">Log in once</span></b><span lang="ja">ログインの証明を PC の中だけに保存</span><span lang="en">Keep the login only on my PC</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">きっかけを決める</span><span lang="en">Decide when</span></b><span lang="ja">予定と玄関の鍵の様子から</span><span lang="en">From my calendar and door lock</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">文を作る</span><span lang="en">Make the text</span></b><span lang="ja">その日の予定から読む文を作る</span><span lang="en">Build the message from today's plan</span></li><li><span class="where"><span lang="ja">Echo</span><span lang="en">Echo</span></span><b><span lang="ja">Echo に送る</span><span lang="en">Send to Echo</span></b><span lang="ja">音量を上げて命令を送る</span><span lang="en">Raise the volume and send it</span></li><li><span class="where"><span lang="ja">Echo</span><span lang="en">Echo</span></span><b><span lang="ja">声で知らせる</span><span lang="en">Speak</span></b><span lang="ja">Echo が日本語でしゃべる</span><span lang="en">Echo says it in Japanese</span></li></ol><p class="flow-note"><span lang="ja">Amazon の公式の方法ではありません。自分の機器で、自分の責任で使っています。</span><span lang="en">This is not an official Amazon method. I use it on my own devices at my own risk.</span></p></figure>
+      <p style="margin-top:22px"><a class="btn" href="https://zenn.dev/ai_daigakusei/articles/alexa-speak-from-pc-japan"><span lang="ja">Zenn の記事を読む</span><span lang="en">Read the article on Zenn (Japanese)</span></a></p><p style="margin-top:22px"><a class="btn" href="https://zenn.dev/ai_daigakusei/articles/switchbot-lock-welcome-home-prompt"><span lang="ja">「おかえり」の記事を読む</span><span lang="en">Read the "welcome home" article (Japanese)</span></a></p>
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Type</span></dt><dd><span lang="ja">個人（コードは非公開）</span><span lang="en">Personal (code not public)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Node.js (alexa-cookie2), Python (requests), SwitchBot API</span><span lang="en">Node.js (alexa-cookie2), Python (requests), SwitchBot API</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">ポイント</span><span lang="en">Key points</span></h2><ul class="proof"><li><span lang="ja">日本の Amazon アカウントでは、ログインの最後のページが404で止まりました。値を1か所だけ amazon.com のものに替えて通しました。</span><span lang="en">With a Japanese Amazon account, the last login page stopped at 404. Changing one value to the amazon.com one fixed it.</span></li><li><span lang="ja">ログインの証明は、古くなる前に自分で更新。断られた時もその場で更新し、1回だけやり直します。</span><span lang="en">The login is refreshed before it gets old, and if Amazon refuses, it refreshes and retries once.</span></li><li><span lang="ja">帰ってくると、PC・スマホ・Echo・全画面のカレンダーの4か所に「おかえり」。「今からやる」を押せば、予定が今の時刻へ動きます。</span><span lang="en">When I get home, "welcome home" appears in four places: PC, phone, Echo and the full-screen calendar. "Start now" moves the task to the current time.</span></li></ul></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月15日</span><span lang="en">Last updated December 15, 2026</span></div>
+</footer>
+</body>
+</html>

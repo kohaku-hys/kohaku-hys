@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Telegram の双方向 bot | 林 琥珀</title>
+<meta name="description" content="OneDrive に増えたファイルの置き場所を、スマホのボタン1つで決められます。スマホから送った質問やメモには、家の PC の Claude が答えたり、メモとして残したりします。">
+<meta property="og:title" content="Telegram の双方向 bot | 林 琥珀">
+<meta property="og:description" content="OneDrive に増えたファイルの置き場所を、スマホのボタン1つで決められます。スマホから送った質問やメモには、家の PC の Claude が答えたり、メモとして残したりします。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html"><span lang="ja">TOP</span><span lang="en">TOP</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品</span><span lang="en">Works</span></a><a href="../index.html#log"><span lang="ja">毎日の記録</span><span lang="en">Daily log</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">Telegram の双方向 bot</span><span lang="en">Two-way Telegram bot</span></p>
+      
+      <p class="kind"><span lang="ja">自作ツール · 個人 · 記事あり</span><span lang="en">My tool · Solo · Article</span></p>
+      <h1><span lang="ja">Telegram の双方向 bot</span><span lang="en">Two-way Telegram bot</span></h1>
+      <p class="lead" lang="ja">OneDrive に増えたファイルの置き場所を、スマホのボタン1つで決められます。スマホから送った質問やメモには、家の PC の Claude が答えたり、メモとして残したりします。</p><p class="lead" lang="en">I decide where new files in OneDrive go with one tap on my phone. Questions and memos I send from my phone are answered or saved by Claude on my home PC.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">OneDrive</span><span lang="en">OneDrive</span></span><b><span lang="ja">ファイルが増える</span><span lang="en">A new file arrives</span></b><span lang="ja">新しいファイルが届く</span><span lang="en">A new file lands in OneDrive</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">置き場所を考える</span><span lang="en">Suggest a place</span></b><span lang="ja">PC の bot が名前と行き先を提案</span><span lang="en">The bot on my PC suggests a name and folder</span></li><li><span class="where"><span lang="ja">スマホ</span><span lang="en">Phone</span></span><b><span lang="ja">スマホに届く</span><span lang="en">Phone alert</span></b><span lang="ja">ボタン付きで Telegram に届く</span><span lang="en">It arrives in Telegram with buttons</span></li><li><span class="where"><span lang="ja">自分</span><span lang="en">Me</span></span><b><span lang="ja">1タップで決める</span><span lang="en">Decide with one tap</span></b><span lang="ja">承認・別の名前・受信箱へ など</span><span lang="en">Approve, rename or send to inbox</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">PC が動かす</span><span lang="en">The PC acts</span></b><span lang="ja">ファイルを移して名前を変える</span><span lang="en">The PC moves and renames the file</span></li></ol><p class="flow-note"><span lang="ja">質問やメモも同じ道を通ります。スマホで送ると、PC の Claude が答えて Telegram に返します。</span><span lang="en">Questions and memos take the same path: I send them from my phone, and Claude on my PC replies in Telegram.</span></p></figure>
+      <p style="margin-top:22px"><a class="btn" href="https://zenn.dev/ai_daigakusei/articles/pc-phone-onedrive-mailbox-telegram"><span lang="ja">Zenn の記事を読む</span><span lang="en">Read the article on Zenn (Japanese)</span></a></p>
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Type</span></dt><dd><span lang="ja">個人（コードは非公開）</span><span lang="en">Personal (code not public)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Python, Telegram Bot API, Claude Code, OneDrive</span><span lang="en">Python, Telegram Bot API, Claude Code, OneDrive</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">ポイント</span><span lang="en">Key points</span></h2><ul class="proof"><li><span lang="ja">ボタンは「承認・別の名前・受信箱へ・ゴミ箱・そのまま」の5つです。確信が持てないファイルは、受信箱に置く案を出します。消す時もゴミ箱のフォルダを通すので、すぐには消えません。</span><span lang="en">There are five buttons: approve, rename, inbox, trash and leave it. When the bot is not sure, it suggests the inbox. Deleting goes through a trash folder, so nothing is lost at once.</span></li><li><span lang="ja">予定や授業の資料を聞く決まった質問には、Claude を通さず1〜2秒で答えます。前は数十秒から数分かかっていました。</span><span lang="en">Common questions about my schedule or class files are answered in 1-2 seconds without Claude. They used to take from tens of seconds to minutes.</span></li><li><span lang="ja">毎日、朝と夜に、終わっていないタスクと締切を送ってきます。</span><span lang="en">Every morning and evening it sends my open tasks and deadlines.</span></li><li><span lang="ja">壁紙のカレンダーの「今やってる？」にスマホで答えると、約30秒で PC に届きます。受け渡しには OneDrive のフォルダを使い、ネットに口を開けていません。</span><span lang="en">When I answer the calendar's "Are you doing it now?" on my phone, the PC gets it in about 30 seconds. A OneDrive folder carries the answer, so no port is opened.</span></li></ul></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月15日</span><span lang="en">Last updated December 15, 2026</span></div>
+</footer>
+</body>
+</html>

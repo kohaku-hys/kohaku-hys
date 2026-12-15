@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>スマートグラス Even G2 で Claude Code を使う | 林 琥珀</title>
+<meta name="description" content="家の PC で動く Claude Code をメガネに映し、かけたまま指示を出して返事を読めるようにしました。同じ会話をメガネと PC で引き継げるので、外で始めた作業を家の PC で続けられます。">
+<meta property="og:title" content="スマートグラス Even G2 で Claude Code を使う | 林 琥珀">
+<meta property="og:description" content="家の PC で動く Claude Code をメガネに映し、かけたまま指示を出して返事を読めるようにしました。同じ会話をメガネと PC で引き継げるので、外で始めた作業を家の PC で続けられます。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html"><span lang="ja">TOP</span><span lang="en">TOP</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品</span><span lang="en">Works</span></a><a href="../index.html#log"><span lang="ja">毎日の記録</span><span lang="en">Daily log</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">スマートグラス Even G2 で Claude Code を使う</span><span lang="en">Using Claude Code on Even G2 smart glasses</span></p>
+      
+      <p class="kind"><span lang="ja">自作ツール · 個人</span><span lang="en">My tool · Solo</span></p>
+      <h1><span lang="ja">スマートグラス Even G2 で Claude Code を使う</span><span lang="en">Using Claude Code on Even G2 smart glasses</span></h1>
+      <p class="lead" lang="ja">家の PC で動く Claude Code をメガネに映し、かけたまま指示を出して返事を読めるようにしました。同じ会話をメガネと PC で引き継げるので、外で始めた作業を家の PC で続けられます。</p><p class="lead" lang="en">Claude Code on my home PC appears in my smart glasses, so I can give instructions and read replies while wearing them. The same session continues on the PC, so work I start outside goes on at home.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">メガネ</span><span lang="en">Glasses</span></span><b><span lang="ja">かけたまま指示</span><span lang="en">Give an instruction</span></b><span lang="ja">メガネで指示を出す</span><span lang="en">Speak or type while wearing them</span></li><li><span class="where"><span lang="ja">スマホ</span><span lang="en">Phone</span></span><b><span lang="ja">スマホが中継</span><span lang="en">Phone relays it</span></b><span lang="ja">Even のアプリが受けて送る</span><span lang="en">The Even app passes it on</span></li><li><span class="where"><span lang="ja">専用の回線</span><span lang="en">Private network</span></span><b><span lang="ja">家の PC へ</span><span lang="en">To my home PC</span></b><span lang="ja">自分だけのネットワークで届く</span><span lang="en">It reaches the PC over a private network</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">Claude が作業</span><span lang="en">Claude works</span></b><span lang="ja">PC の Claude Code が動く</span><span lang="en">Claude Code runs on the PC</span></li><li><span class="where"><span lang="ja">メガネ</span><span lang="en">Glasses</span></span><b><span lang="ja">レンズに返事</span><span lang="en">Reply in the lens</span></b><span lang="ja">返事がメガネに映る</span><span lang="en">The reply appears in the glasses</span></li></ol></figure>
+      
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Type</span></dt><dd><span lang="ja">個人（コードは非公開）</span><span lang="en">Personal (code not public)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Even G2, even-terminal, Claude Code, WSL2, Node.js, tmux</span><span lang="en">Even G2, even-terminal, Claude Code, WSL2, Node.js, tmux</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">ポイント</span><span lang="en">Key points</span></h2><ul class="proof"><li><span lang="ja">最初に使った無料の接続は、毎回ちょうど1時間で切れました。次の方法は起動のたびに接続先が変わったので、最後は自分専用のネットワークにつなぎ、行き先が変わらないようにしました。</span><span lang="en">The first free connection always dropped after exactly one hour. The next one changed its address at every start, so I moved to my own private network with a fixed address.</span></li><li><span lang="ja">落ちても5秒で立ち上がり直し、PC にログオンすると自動で起動します。</span><span lang="en">If it crashes it restarts in 5 seconds, and it starts on its own when I log on.</span></li><li><span lang="ja">月額のサブスクリプションだけで動き、API の従量課金はかかりません。</span><span lang="en">It runs on my monthly subscription, with no pay-per-use API costs.</span></li></ul></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月15日</span><span lang="en">Last updated December 15, 2026</span></div>
+</footer>
+</body>
+</html>
