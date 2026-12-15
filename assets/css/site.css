@@ -310,23 +310,26 @@ p, h1, h2, h3, li { text-wrap: pretty; }
   .fact { padding: 14px 12px 14px 0; }
   .fact b { font-size: 28px; }
   .fact > span { font-size: 13.5px; }
-  .tl li { grid-template-columns: minmax(0, 1fr) 104px; gap: 2px 14px; }
+  /* スマホ: 経歴の写真は小さい横置きをやめ、文の下に横いっぱいで出す */
+  .tl li { grid-template-columns: minmax(0, 1fr); gap: 2px 0; }
   .tl .when { grid-column: 1 / -1; }
   .tl li.same .when { display: none; }
-  .tl li:not(.has-img) .tl-body { grid-column: 1 / -1; }
+  .tl li .tl-body, .tl li:not(.has-img) .tl-body { grid-column: 1 / -1; }
+  .tl-img { grid-column: 1 / -1; margin-top: 8px; }
   .tl-body p { font-size: 15px; }
   .card { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 0 14px; align-content: start; }
   .card .thumb { grid-row: 1 / span 4; margin: 0; }
   .card > :not(.thumb) { grid-column: 2; }
   .card p { font-size: 13.5px; }
-  /* スマホ: 写真は名前の右に小さく。.intro をほどいて、所属と名前だけ写真の横に並べる */
-  .hero .wrap { grid-template-columns: minmax(0, 1fr) 92px; grid-template-areas: none; gap: 0 16px; }
+  /* スマホ: 写真は名前のすぐ下に横いっぱい（本人と TSMC のロゴが両方見える横長の切り出し）。
+     .intro をほどいて、所属→名前→写真→一文…の順に並べる */
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: none; gap: 0; }
   .intro { display: contents; }
-  .intro > * { grid-column: 1 / -1; }
-  .intro > .aff { grid-column: 1 / -1; grid-row: 1; }
-  .intro > h1 { grid-column: 1; grid-row: 2; align-self: center; }
-  .me { grid-area: 2 / 2 / 3 / 3; }
-  .me figcaption { display: none; }
+  .intro > * { grid-column: 1 / -1; order: 4; }
+  .intro > .aff { order: 1; }
+  .intro > h1 { order: 2; }
+  .me { grid-column: 1 / -1; order: 3; margin: 14px 0 4px; }
+  .me img { aspect-ratio: 4 / 3; }
   .facts { grid-area: auto / 1 / auto / -1; margin-top: 28px; }
   .tool { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; }
   .tool .rthumb { width: 96px; }

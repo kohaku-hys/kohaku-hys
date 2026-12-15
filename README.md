@@ -58,7 +58,7 @@
 - GSL（Global Student Leaders）リーダー
 - ピアサポーター（2026年3月の新入生オリエンテーションのスライドを作成）
 - 工大サミット連携 PBL（広島、2026年9月。全体発表とポスター発表）（[広島工業大学のプレスリリース](https://prtimes.jp/main/html/rd/p/000000023.000077462.html)）
-- 学内の英語スピーチコンテスト FIT TALKS 2025 に出場。FIT TALKS 2026 は上級部門で1位（Audience Favorite）
+- 学内の英語スピーチコンテスト FIT TALKS 2025 に出場。FIT TALKS 2026 は上級部門で総合優勝（Audience Favorite）
 - 福岡教育AI活用推進コミュニティ 公開イベント（第3回、2025年12月）で学生登壇「AIによってこれからの世界はどうなるのか」（[イベントのページ](https://www.fuk-miraipf.net/topics/2446)）
 - 同じコミュニティの公開イベント（第6回、2026年10月）で事例紹介の登壇。AI を自分の勉強にどう使っているかを話しました（[イベントのページ](https://www.fuk-miraipf.net/topics/3493)）
 - 本学で開かれた生体医工学の国際会議 BMEiCON 2026・BME IIF 2026 で、学生スタッフを務めました（2026年10月、3日間）（[開催の報告](https://www.t-akagi-lab.com/post/blog87)）
