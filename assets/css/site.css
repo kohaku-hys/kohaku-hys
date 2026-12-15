@@ -88,8 +88,9 @@ a.fact:hover b { color: var(--accent); }
 .fact > span { display: block; margin-top: 6px; font-size: 14.5px; line-height: 1.65; color: color-mix(in srgb, var(--fg) 78%, var(--bg)); }
 
 /* 経歴（年表16行。写真がある行は右に1枚、詳しいページへのリンクを下に） */
-.tl { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
-.tl li { display: grid; grid-template-columns: 4.5em minmax(0, 1fr) 120px; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); align-items: start; }
+/* 経歴の区切りは点線（本人 2026-12-16「-----点線入れて」）。薄い --line だと点線が見えないので少し濃くする */
+.tl { --tl-rule: 1px dashed color-mix(in srgb, var(--fg) 24%, var(--bg)); list-style: none; margin: 0; padding: 0; border-bottom: var(--tl-rule); }
+.tl li { display: grid; grid-template-columns: 4.5em minmax(0, 1fr) 120px; gap: 4px 20px; padding: 14px 0; border-top: var(--tl-rule); align-items: start; }
 .tl li.same { border-top: 0; padding-top: 4px; }
 .tl li.year { display: block; border-top: 0; padding: 28px 0 8px; }
 .tl li.year:first-child { padding-top: 4px; }
