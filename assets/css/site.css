@@ -51,11 +51,24 @@ html[data-lang="en"] [lang="ja"] { display: none !important; }
 
 /* トップの冒頭 */
 /* 2026-12-15 本人「自己紹介みにくい・ページを変えずにすごいと分かるように」: 名前と一文の下に、数字の実績6つと写真4枚を最初の画面に置く */
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); grid-template-areas: "intro term" "facts facts" "career career"; gap: 32px 48px; align-items: start; padding-block: 48px 56px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 260px; grid-template-areas: "intro me"; gap: 36px 56px; align-items: start; padding-block: 48px 48px; }
 .intro { grid-area: intro; }
 .facts { grid-area: facts; }
-.career { grid-area: career; padding: 16px 0 0; border-top: 0; }
-.termbox { grid-area: term; }
+.me { grid-area: me; margin: 0; }
+.me img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; background: var(--soft); }
+.me figcaption { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+.cta { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 22px 0 0; font-size: 15px; }
+.cta a { display: inline-block; padding: 6px 0; }
+#term .termbox { max-width: 680px; }
+/* 作ったツール（トップ）: 小さな絵＋名前＋一行。2列、スマホは1列 */
+.tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--line); }
+.tool { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: start; padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--fg); min-width: 0; }
+a.tool:hover { text-decoration: none; }
+a.tool:hover h3 { color: var(--accent); }
+.tool .rthumb { width: 112px; }
+.tool .rthumb:has(.mini) { min-height: 84px; }
+.tool h3 { margin: 0; font-size: 15.5px; line-height: 1.5; }
+.tool p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: color-mix(in srgb, var(--fg) 78%, var(--bg)); }
 .aff { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
 .hero h1 { font-size: 40px; line-height: 1.25; margin: 0; font-weight: 700; letter-spacing: 0.02em; }
 .hero h1 small { display: block; font: 400 14px var(--font-mono); color: var(--muted); margin-top: 6px; letter-spacing: 0; }
@@ -77,7 +90,7 @@ a.fact:hover b { color: var(--accent); }
 .tl li.year { display: block; border-top: 0; padding: 28px 0 8px; }
 .tl li.year:first-child { padding-top: 4px; }
 .tl li.year h3 { margin: 0; font: 600 18px/1.3 var(--font-mono); letter-spacing: 0.02em; }
-.tl-body p.key { font-weight: 600; }
+.tl-body p.hi { font-weight: 600; }
 .tl li:not(.has-img) .tl-body { grid-column: 2 / 4; }
 .tl .when { padding-top: 1px; font-size: 13.5px; color: var(--fg); font-weight: 500; }
 .tl-body p { margin: 0; }
@@ -252,10 +265,20 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
   .flow b, .flow li > span:not(.where) { grid-column: 2; }
 }
 
+/* 2026-12-15 レビュー3: 日本語を語の途中で折らない（対応ブラウザだけ効く） */
+:lang(ja) { word-break: auto-phrase; line-break: strict; }
+p, h1, h2, h3, li { text-wrap: pretty; }
+.screen { padding-bottom: 22px; }
+.card .more { margin-top: auto; padding-top: 8px; }
+.tool .rthumb, .tool .rthumb:has(.mini) { aspect-ratio: auto; height: 100px; min-height: 0; }
+.tool .rthumb .mini { padding: 6px 8px; font-size: 11px; line-height: 1.35; }
+.tool .rthumb img { object-fit: cover; }
+.keys .key { display: inline-block; padding: 8px 6px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 @media (max-width: 800px) {
-  .hero .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "facts" "career" "term"; padding-block: 36px 40px; gap: 28px; }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) 150px; grid-template-areas: "intro me"; padding-block: 36px 40px; gap: 28px 24px; }
+  .tools { grid-template-columns: minmax(0, 1fr); }
   .facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -263,7 +286,8 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
 }
 @media (max-width: 600px) {
   .bar .wrap { flex-wrap: wrap; gap: 8px 16px; }
-  .bar nav { order: 3; width: 100%; margin-left: 0; gap: 18px; }
+  .bar nav { order: 3; width: 100%; margin-left: 0; gap: 13px; }
+  .bar nav a { font-size: 13.5px; }
   .langs { margin-left: auto; }
   .cards { grid-template-columns: minmax(0, 1fr); }
   .news li, .items li, .timeline li { grid-template-columns: minmax(0, 1fr); }
@@ -291,4 +315,15 @@ footer { color: var(--muted); font-size: 13px; padding-block: 28px 40px; border-
   .card .thumb { grid-row: 1 / span 4; margin: 0; }
   .card > :not(.thumb) { grid-column: 2; }
   .card p { font-size: 13.5px; }
+  /* スマホ: 写真は名前の右に小さく。.intro をほどいて、所属と名前だけ写真の横に並べる */
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) 92px; grid-template-areas: none; gap: 0 16px; }
+  .intro { display: contents; }
+  .intro > * { grid-column: 1 / -1; }
+  .intro > .aff { grid-column: 1 / -1; grid-row: 1; }
+  .intro > h1 { grid-column: 1; grid-row: 2; align-self: center; }
+  .me { grid-area: 2 / 2 / 3 / 3; }
+  .me figcaption { display: none; }
+  .facts { grid-area: auto / 1 / auto / -1; margin-top: 28px; }
+  .tool { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; }
+  .tool .rthumb { width: 96px; }
 }
