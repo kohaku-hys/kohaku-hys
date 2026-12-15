@@ -29,7 +29,7 @@
 
 | 名前 | 何をするか | 技術 |
 | --- | --- | --- |
-| Q-Trip（Q-Quest GROW、4人チーム） | 焼きなまし法で巡回セールスマン問題を解き、九州の旅行ルートを組む Web アプリ。DEMODAY ではこのアプリで福岡市を回るシミュレーション動画を発表した | Next.js, TypeScript |
+| Q-Trip（Q-Quest GROW、4人チーム） | 焼きなまし法で巡回セールスマン問題を解き、九州の旅行ルートを組む Web アプリ。DEMODAY ではこのアプリで福岡市を回るシミュレーション動画を発表した（[中間発表の報告](https://mitouteki.jp/r6/blog/632/)） | Next.js, TypeScript |
 | エンドレス シューティングゲーム（授業のチーム制作） | 縦スクロールのシューティングゲーム。チームのリーダーとして main の部分を書いた | C++, DxLib |
 | 台湾での国際 PBL で使った測定キット | ガスセンサの値を段階ごとに記録し、それをグラフにする | Arduino, Python |
 | 学習管理の Discord bot（個人。2026年6月に運用を終了） | ポモドーロ、タスク管理、Google Calendar 連携、Claude API の応答を1つにまとめた bot | Python, discord.py, SQLite |
@@ -46,11 +46,11 @@
 
 - タイ KMITL から来た研修生の受け入れ（2025年6月、アテンド）
 - 台湾 亜洲大学の学生との交流会（2025年8月）
-- タイ KMITL 短期派遣研修（2026年2月、約2週間）
-- シンガポール SAIL Program（2026年3月。フィリピン・セブの CPILS でオンライン留学を3週間受けたあと、シンガポールのテマセク・ポリテクニックで1週間）
-- 台湾 国立宜蘭大学との国際 PBL「An AI-Based Electronic Nose for Beverage Flavor Classification」（2026年8月、英語で最終発表）
+- タイ KMITL 短期派遣研修（2026年2月、約2週間）（[大学の記事](https://www.fit.ac.jp/news/archives/5268)）
+- シンガポール SAIL Program（2026年3月。フィリピン・セブの CPILS でオンライン留学を3週間受けたあと、シンガポールのテマセク・ポリテクニックで1週間）（[大学の記事](https://www.fit.ac.jp/news/archives/5273)）
+- 台湾 国立宜蘭大学との国際 PBL「An AI-Based Electronic Nose for Beverage Flavor Classification」（2026年8月、英語で最終発表）（[大学の記事](https://www.fit.ac.jp/news/archives/5448)）
 - 台湾 雲林科技大学の半導体サマーキャンプ（2026年8月、修了）
-- 韓国 昌原国立大学の gPBL（2026年9月、英語で成果発表）
+- 韓国 昌原国立大学の gPBL（2026年9月、英語で成果発表）（[大学の記事](https://www.fit.ac.jp/news/archives/5399)）
 
 ## 学内外の活動
 
