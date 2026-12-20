@@ -1,8 +1,8 @@
 {
-"updated":"2026-12-13",
+"updated":"2026-12-20",
 "notes_since":"2026-07-03",
 "since":"2026-10-16",
-"until":"2026-12-12",
+"until":"2026-12-19",
 "method":{
 "gap_min":15,
 "note":"Claude Code の会話記録の時刻から計算"
@@ -1938,6 +1938,91 @@
 "en":[
 "Summarized the Christmas BBQ survey and wrote a report",
 "Rebuilt my portfolio into multiple pages"
+]
+},
+"2026-12-13":{
+"h":0.0,
+"p":0,
+"a":10
+},
+"2026-12-14":{
+"h":0.8,
+"p":6,
+"a":12,
+"t":[
+"club",
+"study"
+],
+"ja":[
+"学内の英語プログラムで作る生成AI活用ガイドラインのスライドに、参考文献を付け直した",
+"技術者倫理の事例検討の発表原稿を出した"
+],
+"en":[
+"Added proper references to the slides of a generative AI usage guideline for an English program at my university",
+"Submitted my script for a case study presentation in engineering ethics"
+]
+},
+"2026-12-15":{
+"h":2.9,
+"p":50,
+"a":9,
+"t":[
+"study",
+"build"
+],
+"ja":[
+"実験で交流ブリッジを使い、コイルのインダクタンスを測った",
+"ポートフォリオの経歴を出来事ごとに分け、大学の記事へのリンクを足した"
+],
+"en":[
+"Measured the inductance of a coil with an AC bridge in a lab class",
+"Split my portfolio timeline into single events and added links to university news articles"
+]
+},
+"2026-12-16":{
+"h":2.5,
+"p":23,
+"a":8,
+"t":[
+"build",
+"study"
+],
+"ja":[
+"ポートフォリオのトップに海外研修や半導体イベントの回数を出し、経歴の行を押せるようにした",
+"技術者倫理の課題を出した"
+],
+"en":[
+"Added counts of overseas programs and semiconductor events to my portfolio's top page, and made timeline rows clickable",
+"Submitted an engineering ethics assignment"
+]
+},
+"2026-12-17":{
+"h":0.1,
+"p":3,
+"a":9
+},
+"2026-12-18":{
+"h":0.1,
+"p":2,
+"a":11
+},
+"2026-12-19":{
+"h":1.0,
+"p":9,
+"a":5,
+"t":[
+"study",
+"build"
+],
+"ja":[
+"電子回路の中間テストに向けて、過去問を解説する縦型の短い動画を7本作った",
+"学期末テストに向けて104問の問題集を作った",
+"GitHub の自己紹介を、数字と週ごとの作業時間から入る形に作り直した"
+],
+"en":[
+"Made seven short vertical videos explaining past exam problems for my electronic circuits midterm",
+"Made a 104-question practice set for a final exam",
+"Rebuilt my GitHub profile to open with numbers and weekly work hours"
 ]
 }
 }
