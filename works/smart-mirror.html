@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>中古のフィットネスミラーをスマートミラーに | 林 琥珀</title>
+<meta name="description" content="サービスが終わった中古のフィットネスミラー（中身は Android）を、家の PC から予定と天気を映す鏡にしました。ふだんはただの鏡で、触るか前に立つと表示が出ます。ボタンを押すと、いま放送中のニュースも開きます。">
+<meta property="og:title" content="中古のフィットネスミラーをスマートミラーに | 林 琥珀">
+<meta property="og:description" content="サービスが終わった中古のフィットネスミラー（中身は Android）を、家の PC から予定と天気を映す鏡にしました。ふだんはただの鏡で、触るか前に立つと表示が出ます。ボタンを押すと、いま放送中のニュースも開きます。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261216m">
+<script src="../assets/js/site.js?v=20261216m" defer></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22" rx="5"/><path d="M14 9V5M20 9V5M26 9V5M14 35v-4M20 35v-4M26 35v-4M9 14H5M9 20H5M9 26H5M35 14h-4M35 20h-4M35 26h-4"/><path d="M16.5 14.5v11M23.5 14.5 17 20l6.5 5.5"/></g></svg><span><small>PORTFOLIO</small><b>kohaku.h</b></span></a>
+    <nav aria-label="pages"><a href="../index.html#career"><span lang="ja">経歴</span><span lang="en">Background</span></a><a href="../index.html#pickup"><span lang="ja">注目の3つ</span><span lang="en">Highlights</span></a><a href="../index.html#tools"><span lang="ja">作ったツール</span><span lang="en">Tools</span></a><a href="../works.html" aria-current="page"><span lang="ja">作品一覧</span><span lang="en">All works</span></a><a href="../about.html"><span lang="ja">私について</span><span lang="en">About</span></a><a href="../index.html#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="detail">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">TOP</a> ／ <a href="../works.html"><span lang="ja">作品</span><span lang="en">Works</span></a> ／ <span lang="ja">中古のフィットネスミラーをスマートミラーに</span><span lang="en">A used fitness mirror turned into a smart mirror</span></p>
+      <div class="detail-hero"><img src="../assets/img/smart-mirror-page.png" alt="時刻・天気・メモ・予定・締切が並ぶ鏡のページ" width="428" height="760" style="object-fit:contain"></div>
+      <p class="kind"><span lang="ja">自作ツール</span><span lang="en">My tool</span> · <span lang="ja">個人</span><span lang="en">Solo</span> · <span lang="ja">記事あり</span><span lang="en">Article</span> · <span lang="ja">コード公開</span><span lang="en">Open source</span></p>
+      <h1><span lang="ja">中古のフィットネスミラーをスマートミラーに</span><span lang="en">A used fitness mirror turned into a smart mirror</span></h1>
+      <p class="lead" lang="ja">サービスが終わった中古のフィットネスミラー（中身は Android）を、家の PC から予定と天気を映す鏡にしました。ふだんはただの鏡で、触るか前に立つと表示が出ます。ボタンを押すと、いま放送中のニュースも開きます。</p><p class="lead" lang="en">I bought a used fitness mirror whose service had ended. It runs Android inside. Now my home PC shows my schedule and the weather on it. Most of the time it is just a mirror, and the display turns on when I touch it or stand in front of it. One button opens a news channel that is live right now.</p>
+      <figure class="flow"><figcaption><span lang="ja">仕組みの図</span><span lang="en">How it works</span></figcaption><ol><li><span class="where"><span lang="ja">鏡</span><span lang="en">Mirror</span></span><b><span lang="ja">前を写す</span><span lang="en">Watch the front</span></b><span lang="ja">カメラを 320×240・2fps に落として PC へ</span><span lang="en">Camera at 320×240, 2 fps, sent to the PC</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">顔を探す</span><span lang="en">Look for a face</span></b><span lang="ja">YuNet で2フレーム続けて見つけたら</span><span lang="en">YuNet finds a face in 2 frames in a row</span></li><li><span class="where"><span lang="ja">鏡</span><span lang="en">Mirror</span></span><b><span lang="ja">表示を点ける</span><span lang="en">Turn the display on</span></b><span lang="ja">バックライトを 0 から戻す（約2秒）</span><span lang="en">Backlight back from 0 (about 2 s)</span></li><li><span class="where"><span lang="ja">PC</span><span lang="en">PC</span></span><b><span lang="ja">ページを出す</span><span lang="en">Serve the page</span></b><span lang="ja">時刻・天気・メモ・予定・締切</span><span lang="en">Time, weather, notes, events, deadlines</span></li><li><span class="where"><span lang="ja">自分</span><span lang="en">Me</span></span><b><span lang="ja">ボタンを押す</span><span lang="en">Press a button</span></b><span lang="ja">News・YouTube・Android など</span><span lang="en">News, YouTube, Android and more</span></li><li><span class="where"><span lang="ja">鏡</span><span lang="en">Mirror</span></span><b><span lang="ja">生放送を開く</span><span lang="en">Open live news</span></b><span lang="ja">放送中の局を NewPipe で開く</span><span lang="en">Opens a channel that is live, in NewPipe</span></li></ol></figure>
+      <p style="margin-top:22px"><a class="btn" href="https://zenn.dev/ai_daigakusei/articles/fitness-mirror-smart-mirror"><span lang="ja">Zenn の記事を読む</span><span lang="en">Read the article (Japanese)</span></a> <a class="btn ghost" href="https://github.com/kohaku-hys/smart-mirror-te630"><span lang="ja">GitHub のコードを見る</span><span lang="en">See the code on GitHub</span></a></p>
+      <dl class="meta"><div><dt><span lang="ja">形</span><span lang="en">Format</span></dt><dd><span lang="ja">個人（コードは MIT で公開）</span><span lang="en">Solo (code public, MIT)</span></dd></div><div><dt><span lang="ja">技術</span><span lang="en">Tech</span></dt><dd><span lang="ja">Android (adb), Python, OpenCV (YuNet), ffmpeg, kiFOSSk</span><span lang="en">Android (adb), Python, OpenCV (YuNet), ffmpeg, kiFOSSk</span></dd></div><div><dt><span lang="ja">記事</span><span lang="en">Article</span></dt><dd><span lang="ja">2026年12月（Zenn）</span><span lang="en">December 2026 (Zenn)</span></dd></div><div><dt><span lang="ja">使い方</span><span lang="en">Use</span></dt><dd><span lang="ja">家で使っている</span><span lang="en">In use at home</span></dd></div></dl>
+      <div class="body"><h2><span lang="ja">作った流れ</span><span lang="en">How I made it</span></h2><ol class="steps"><li class="text-only"><div><h3><span lang="ja">サービスが終わった鏡を中古で買う</span><span lang="en">Buying a used mirror whose service had ended</span></h3><p lang="ja">メルカリで 31,500円。再起動すると運営のログイン画面に戻されました。Wi-Fi 越しの adb がパスワードなしの root で開いていたので、そこから中を入れ替えました。</p><p lang="en">I paid 31,500 yen on Mercari. After a restart it went back to the old login screen. But adb over Wi-Fi was open as root with no password, so I changed the software from there.</p></div></li><li><div><h3><span lang="ja">ふだんは鏡、前に立つと表示</span><span lang="en">A mirror most of the time</span></h3><p lang="ja">写真は家の鏡です。前に立つ人と予定の欄にはモザイクをかけています。</p><p lang="en">This is the mirror at home. The person and the event list are blurred.</p></div><img style="object-position:center 15%" src="../assets/img/smart-mirror-real.jpg" alt="予定と天気が映った姿見。前に立つ人と予定の欄はモザイク" loading="lazy" width="1000" height="1778"></li><li><div><h3><span lang="ja">表示のページ</span><span lang="en">The page on the mirror</span></h3><p lang="ja">家の PC のサーバーが出すページを、全画面のブラウザで映しています。画面のメモと予定は見本です。</p><p lang="en">A server on my home PC makes this page, and a full-screen browser shows it. The notes and events here are samples.</p></div><img style="object-fit:contain" src="../assets/img/smart-mirror-page.png" alt="時刻・天気・メモ・予定・締切と、下に並ぶボタン" loading="lazy" width="428" height="760"></li><li class="text-only"><div><h3><span lang="ja">いちばん手こずった所</span><span lang="en">The hardest part</span></h3><p lang="ja">鏡を軽く叩くだけでブラウザの設定画面が開き、ページの URL がトークンごと見えていました。ページの側では止められなかったので、ブラウザ（kiFOSSk）のソースに1行足してビルドし直しました。</p><p lang="en">A light tap on the mirror opened the browser settings, which showed the page URL with its token. I could not stop it from the page, so I added one line to the browser (kiFOSSk) source and built it again.</p></div></li></ol></div>
+      <p class="back"><a class="btn ghost" href="../works.html"><span lang="ja">作品の一覧にもどる</span><span lang="en">Back to all works</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Kohaku Hayashi ・ <span lang="ja">最終更新 2026年12月22日</span><span lang="en">Last updated December 22, 2026</span></div>
+</footer>
+</body>
+</html>
