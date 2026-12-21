@@ -4,7 +4,7 @@
 福岡工業大学 工学部 電子情報工学科 2年（2025年入学）。目指しているのは、海外の人とも一緒に仕事ができる半導体のエンジニアです。
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-写真と経歴-0f766e)](https://kohaku-hys.github.io/kohaku-hys/)
-[![Zenn](https://img.shields.io/badge/Zenn-記事12本-3EA8FF)](https://zenn.dev/ai_daigakusei)
+[![Zenn](https://img.shields.io/badge/Zenn-記事14本-3EA8FF)](https://zenn.dev/ai_daigakusei)
 [![claude-code-skills](https://img.shields.io/badge/claude--code--skills-スキル24・エージェント13-555)](https://github.com/kohaku-hys/claude-code-skills)
 
 ## 数字で見る
@@ -16,7 +16,7 @@
 | ✈️ | **海外研修 5回** | タイ・シンガポール・台湾2回・韓国（2026年2月〜9月） |
 | 🎓 | **半導体 6回** | 九州大学のプログラム3つ修了・IBM の設計ゲーム・米国領事館のセミナー・台湾のサマーキャンプ |
 | 🧩 | **スキル 24個** | 自作の Claude Code スキルを公開。エージェント13体つき |
-| 📝 | **記事 12本** | Zenn に、自作ツールの作り方を書いた |
+| 📝 | **記事 14本** | Zenn に、自作ツールの作り方を書いた |
 | ⏱️ | **70.6 時間** | AI と作業した実測の時間（2026/10/16〜12/12。58日のうち45日・最長13日連続） |
 | 🤖 | **442 回** | 同じ期間に、決まった時刻に自動で動いた作業の回数（締切の確認・授業資料の取得など） |
 
@@ -56,6 +56,7 @@ Claude Code の会話記録の時刻から機械で数えた値です。やり�
 | 授業動画を見る時間が足りない | 授業動画から予習レポート：板書を読んで、数式入りの Word にする | 予習で使用。作り方を [Zenn](https://zenn.dev/ai_daigakusei/articles/claude-code-cdp-sharepoint-automation) に公開 |
 | 対面授業の専門用語についていけない | 授業のリアルタイム文字起こし：3分ごとに用語の解説を挟む | 時間割を見て、授業中だけ自動で動く |
 | レポートやスライドの出来が毎回ばらつく | claude-code-skills：確認の質問から仕上げの検査まで、同じ手順で作る | スキル24個・エージェント13体を [GitHub](https://github.com/kohaku-hys/claude-code-skills) で公開 |
+| 大きい鏡が欲しい・家にテレビが無い | 中古のフィットネスミラー（中身は Android）を改造したスマートミラー：前に立つと予定と天気が出て、押すとニュースの生放送が開く | 家で使用中。作り方を [Zenn](https://zenn.dev/ai_daigakusei/articles/fitness-mirror-smart-mirror)、コードを [GitHub](https://github.com/kohaku-hys/smart-mirror-te630) に公開 |
 | 予定を入れても始めない | 壁紙の上の Google カレンダー：予定の時刻に「今やってる？」と聞く | 毎日使用。作り方を [Zenn](https://zenn.dev/ai_daigakusei/articles/google-calendar-desktop-widget) に公開 |
 
 <details>
@@ -78,7 +79,7 @@ Claude Code の会話記録の時刻から機械で数えた値です。やり�
 
 | いつ | 何をしたか |
 | --- | --- |
-| 2026.12 | 🏆 FIT TALKS 2026（上級部門）で総合優勝 |
+| 2026.12 | 🏆 FIT TALKS 2026（上級部門）で総合優勝／サービスが終わったフィットネスミラーをスマートミラーに改造（[Zenn](https://zenn.dev/ai_daigakusei/articles/fitness-mirror-smart-mirror)） |
 | 2026.10 | claude-code-skills を公開／福岡教育AI活用推進コミュニティ（第6回）で事例紹介の登壇（[ページ](https://www.fuk-miraipf.net/topics/3493)）／国際会議 BMEiCON 2026 の学生スタッフ（[報告](https://www.t-akagi-lab.com/post/blog87)） |
 | 2026.09 | 韓国 昌原国立大学の gPBL（[大学の記事](https://www.fit.ac.jp/news/archives/5399)）／工大サミット連携 PBL・広島（[プレスリリース](https://prtimes.jp/main/html/rd/p/000000023.000077462.html)） |
 | 2026.08 | 台湾 雲林科技大学の半導体サマーキャンプ／台湾 国立宜蘭大学との国際 PBL（[大学の記事](https://www.fit.ac.jp/news/archives/5448)） |
